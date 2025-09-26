@@ -1,0 +1,44 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "Scratchpad: Deepseek",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/deepseek/scratchpad_deepseek.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/deepseek",
+            "args": []
+        },
+        {
+            "name": "LoRA inference",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/deepseek/local_inference.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/deepseek",
+            "args": []
+        },
+        {
+            "name": "Search-R1",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/Search-R1/infer.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}/Search-R1",
+            "args": [],
+            "python": "/home/ubuntu/miniconda3/envs/search-r1/bin/python"
+        }
+    ]
+}
+
+// python search_r1_corpus/convert_elara_to_corpus.py
+// conda activate retriever
+// bash search_r1/search/build_index.sh
+// bash retrieval_launch.sh 
+// conda activate search_r1
+// python infer.py
